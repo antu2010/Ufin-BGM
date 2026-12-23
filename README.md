@@ -60,7 +60,7 @@ tools/release.sh patch             # or minor, major, or an exact version such a
 It tests, bumps the plugin version, builds, zips, tags, pushes and creates the GitHub release. It needs `zip` and a
 signed-in [GitHub CLI](https://cli.github.com/) (`gh auth login`).
 
-##AI Use
+## AI Use
 AI was heavily used to write this plugin's code, the main idea, design and UI/UX were made by me
 
 ## Troubleshooting
